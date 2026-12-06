@@ -1,0 +1,54 @@
+"use client";
+
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { useEffect, useState } from "react";
+import { buildWhatsAppLink } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "./WhatsAppIcon";
+
+/**
+ * Floating monochrome WhatsApp button fixed to the bottom-right.
+ * Appears only after the Hero section scrolls out of view.
+ */
+export function FloatingWhatsAppButton() {
+  const [visible, setVisible] = useState(false);
+  const prefersReducedMotion = useReducedMotion();
+
+  useEffect(() => {
+    const heroElement = document.getElementById("hero");
+    if (!heroElement) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setVisible(!entry.isIntersecting);
+      },
+      { threshold: 0.05 }
+    );
+
+    observer.observe(heroElement);
+    return () => observer.disconnect();
+  }, []);
+
+  const whatsappHref = buildWhatsAppLink(
+    "Hi Build My Site! I'd like to enquire about a website for my business."
+  );
+
+  return (
+    <AnimatePresence>
+      {visible && (
+        <motion.a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat on WhatsApp"
+          initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, scale: 0.85, y: 12 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.85, y: 12 }}
+          transition={{ duration: 0.22 }}
+          className="fixed bottom-6 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#0A0A0A] bg-[#E7FD3A] text-[#0A0A0A] shadow-tile transition-transform duration-200 hover:-translate-y-0.5 hover:scale-105"
+        >
+          <WhatsAppIcon className="h-6 w-6" />
+        </motion.a>
+      )}
+    </AnimatePresence>
+  );
+}

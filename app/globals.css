@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Monochrome base tokens + poppy reference accents */
+  --color-pure-white: #FFFFFF;
+  --color-off-white: #F5F5F5;
+  --color-light-grey: #E5E5E5;
+  --color-mid-grey: #A3A3A3;
+  --color-dark-grey: #525252;
+  --color-pure-black: #0A0A0A;
+  --color-panel-black: #111111;
+  --color-pop-coral: #FE5139;
+  --color-pop-violet: #983BFF;
+  --color-pop-lime: #E7FD3A;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F5F5;
+    color: #0A0A0A;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F5F5F5;
+    color: #0A0A0A;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+/* Hide native cursor only when custom mouse cursor is active */
+@media (hover: hover) and (pointer: fine) {
+  html.custom-cursor-enabled,
+  html.custom-cursor-enabled * {
+    cursor: none !important;
+  }
+}
+
+/* 24px dot-grid patterns with crisp visible opacity */
+.bg-dot-light {
+  background-color: #F5F5F5;
+  background-image: radial-gradient(rgba(10, 10, 10, 0.16) 1.35px, transparent 1.35px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-dark {
+  background-color: #0A0A0A;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.17) 1.35px, transparent 1.35px);
+  background-size: 24px 24px;
+}
+
+/* Soft, large monochrome elevation shadows */
+.shadow-soft {
+  box-shadow: 0 20px 50px -15px rgba(10, 10, 10, 0.12);
+}
+
+.shadow-tile {
+  box-shadow: 0 24px 48px -12px rgba(10, 10, 10, 0.14);
+}
+
+.shadow-nav {
+  box-shadow: 0 12px 36px -12px rgba(10, 10, 10, 0.12);
+}
+
+/* Slow spinning animation for the circular sticker badge */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 18s linear infinite;
+}
+
+/* Horizontal auto-scrolling marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-spin-slow,
+  .animate-marquee {
+    animation: none !important;
+  }
+}

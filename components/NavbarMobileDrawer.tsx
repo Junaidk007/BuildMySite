@@ -41,7 +41,7 @@ export function NavbarMobileDrawer({ links }: NavbarMobileDrawerProps) {
         aria-expanded={isOpen}
         aria-controls="mobile-nav-drawer"
         aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E5E5E5] bg-[#FFFFFF] text-[#0A0A0A] transition-colors hover:bg-[#F5F5F5]"
+        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E5E5E5] bg-[#FFFFFF] text-[#0A0A0A] transition-colors hover:bg-[#F5F5F5] sm:h-10 sm:w-10"
       >
         {isOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
       </button>
@@ -54,7 +54,7 @@ export function NavbarMobileDrawer({ links }: NavbarMobileDrawerProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="absolute left-4 right-4 top-[calc(100%+0.75rem)] rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-4 shadow-soft"
+            className="absolute left-0 right-0 top-[calc(100%+0.625rem)] rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-3 shadow-soft"
           >
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
               {links.map((link) => (

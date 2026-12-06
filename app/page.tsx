@@ -62,19 +62,19 @@ export default function HomePage() {
         <Marquee />
 
         {/* 3. SERVICES — BENTO GRID (light) */}
-        <section id="services" className="bg-dot-light py-24 md:py-32">
+        <section id="services" className="bg-dot-light py-16 sm:py-24 md:py-32">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
               <div className="mx-auto max-w-2xl text-center">
                 <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#525252]">
                   Services
                 </p>
-                <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#0A0A0A] sm:text-5xl">
+                <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#0A0A0A] sm:text-4xl md:text-5xl">
                   Everything your business needs to look legit.
                 </h2>
               </div>
 
-              <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-3">
+              <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-14 sm:gap-5 md:grid-cols-3">
                 <BentoCard
                   className="md:col-span-2"
                   accent="lime"
@@ -125,7 +125,7 @@ export default function HomePage() {
         {/* 4. PRICING (black section, white cards on dark panel) */}
         <section
           id="pricing"
-          className="bg-dot-dark py-24 text-[#FFFFFF] md:py-32"
+          className="bg-dot-dark py-16 text-[#FFFFFF] sm:py-24 md:py-32"
         >
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
@@ -133,12 +133,12 @@ export default function HomePage() {
                 <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#A3A3A3]">
                   Pricing
                 </p>
-                <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#FFFFFF] sm:text-5xl">
+                <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#FFFFFF] sm:text-4xl md:text-5xl">
                   Simple pricing. Pay once.
                 </h2>
               </div>
 
-              <div className="mt-14">
+              <div className="mt-10 sm:mt-14">
                 <PricingSectionPanel
                   businessCard={
                     <PricingCard
@@ -165,19 +165,19 @@ export default function HomePage() {
         </section>
 
         {/* 5. HOW IT WORKS (light) */}
-        <section id="how-it-works" className="bg-dot-light py-24 md:py-32">
+        <section id="how-it-works" className="bg-dot-light py-16 sm:py-24 md:py-32">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
               <div className="mx-auto max-w-2xl text-center">
                 <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#525252]">
                   How it works
                 </p>
-                <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#0A0A0A] sm:text-5xl">
+                <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#0A0A0A] sm:text-4xl md:text-5xl">
                   No drama. Just delivery.
                 </h2>
               </div>
 
-              <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-3">
+              <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-14 sm:gap-5 md:grid-cols-3">
                 <StepCard
                   stepNumber="1"
                   title="Brief"
@@ -204,7 +204,7 @@ export default function HomePage() {
         {/* 6. BUILT TO SELL (black section, 4-card bento) */}
         <section
           id="built-to-sell"
-          className="bg-dot-dark py-24 text-[#FFFFFF] md:py-32"
+          className="bg-dot-dark py-16 text-[#FFFFFF] sm:py-24 md:py-32"
         >
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
@@ -212,12 +212,12 @@ export default function HomePage() {
                 <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#A3A3A3]">
                   Built to sell
                 </p>
-                <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#FFFFFF] sm:text-5xl">
+                <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#FFFFFF] sm:text-4xl md:text-5xl">
                   Small details that turn visitors into customers.
                 </h2>
               </div>
 
-              <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-3">
+              <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-14 sm:gap-5 md:grid-cols-3">
                 <BentoCard
                   variant="dark"
                   accent="coral"
@@ -260,7 +260,7 @@ export default function HomePage() {
         {/* 7. SAMPLE WORK (white cards on dark panel) */}
         <section
           id="work"
-          className="border-t border-white/10 bg-[#0A0A0A] py-24 text-[#FFFFFF] md:py-32"
+          className="border-t border-white/10 bg-[#0A0A0A] py-16 text-[#FFFFFF] sm:py-24 md:py-32"
         >
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
@@ -268,12 +268,12 @@ export default function HomePage() {
                 <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#A3A3A3]">
                   Work
                 </p>
-                <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#FFFFFF] sm:text-5xl">
+                <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#FFFFFF] sm:text-4xl md:text-5xl">
                   Recent work.
                 </h2>
               </div>
 
-              <div className="mt-14 rounded-3xl border border-white/12 bg-[#111111] p-5 sm:p-8 md:p-10">
+              <div className="mt-10 rounded-3xl border border-white/12 bg-[#111111] p-4 sm:mt-14 sm:p-8 md:p-10">
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                   {/* TODO: Replace placeholder screenshot with real Little Knot Studio capture */}
                   <SampleCard
@@ -299,19 +299,19 @@ export default function HomePage() {
         </section>
 
         {/* 8. TEAM (light) */}
-        <section id="team" className="bg-dot-light py-24 md:py-32">
+        <section id="team" className="bg-dot-light py-16 sm:py-24 md:py-32">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
               <div className="mx-auto max-w-2xl text-center">
                 <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#525252]">
                   Team
                 </p>
-                <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#0A0A0A] sm:text-5xl">
+                <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#0A0A0A] sm:text-4xl md:text-5xl">
                   Two developers. One goal.
                 </h2>
               </div>
 
-              <div className="mx-auto mt-14 grid max-w-4xl grid-cols-1 gap-6 md:grid-cols-2">
+              <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-5 sm:mt-14 sm:gap-6 md:grid-cols-2">
                 <TeamCard
                   name="Junaid Khan"
                   initials="JK"
@@ -336,28 +336,28 @@ export default function HomePage() {
         {/* 9. ENQUIRY / CTA BAND (black, large) */}
         <section
           id="enquiry"
-          className="bg-dot-dark py-24 text-[#FFFFFF] md:py-32"
+          className="bg-dot-dark py-16 text-[#FFFFFF] sm:py-24 md:py-32"
         >
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <Reveal>
-              <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
-                <div className="lg:col-span-5">
+              <div className="grid grid-cols-1 items-start gap-10 sm:gap-12 lg:grid-cols-12">
+                <div className="text-center lg:col-span-5 lg:text-left">
                   <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-[#A3A3A3]">
                     Start a project
                   </p>
-                  <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.03em] text-[#FFFFFF] sm:text-5xl">
+                  <h2 className="mt-3 font-heading text-[1.75rem] font-bold leading-[1.12] tracking-[-0.03em] text-[#FFFFFF] sm:text-4xl md:text-5xl">
                     Ready to get your website?
                   </h2>
-                  <p className="mt-4 max-w-md text-base leading-relaxed text-[#A3A3A3] sm:text-lg">
+                  <p className="mx-auto mt-4 max-w-md text-[15px] leading-relaxed text-[#A3A3A3] sm:text-lg lg:mx-0">
                     Send us a quick enquiry. It opens straight in WhatsApp.
                   </p>
 
-                  <div className="mt-8">
+                  <div className="mt-7 sm:mt-8">
                     <a
                       href={directWhatsAppHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group inline-flex items-center gap-2.5 rounded-full bg-[#FFFFFF] px-7 py-3.5 text-sm font-semibold text-[#0A0A0A] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#E7FD3A]"
+                      className="group inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#FFFFFF] px-7 py-3.5 text-sm font-semibold text-[#0A0A0A] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#E7FD3A] sm:w-auto"
                     >
                       <WhatsAppIcon className="h-4 w-4" />
                       <span>Chat on WhatsApp</span>

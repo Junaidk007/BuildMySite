@@ -14,20 +14,20 @@ const NAV_LINKS = [
  */
 export function Navbar() {
   return (
-    <header className="sticky top-4 z-50 px-4 sm:px-6">
-      <div className="relative mx-auto flex max-w-[1200px] items-center justify-between rounded-full border border-[#E5E5E5] bg-[#FFFFFF]/90 px-3 py-2 shadow-nav backdrop-blur-md sm:px-4">
+    <header className="sticky top-3 z-50 px-3 sm:top-4 sm:px-6">
+      <div className="relative mx-auto flex max-w-[1200px] items-center justify-between gap-2 rounded-full border border-[#E5E5E5] bg-[#FFFFFF]/90 px-2.5 py-1.5 shadow-nav backdrop-blur-md sm:px-4 sm:py-2">
         {/* Brand mark + wordmark */}
         <a
           href="#hero"
-          className="flex items-center gap-2.5 rounded-full pl-1 pr-2 py-1 text-[#0A0A0A] transition-opacity hover:opacity-80"
+          className="flex shrink-0 items-center gap-2 rounded-full py-1 pl-0.5 pr-1 text-[#0A0A0A] transition-opacity hover:opacity-80 sm:gap-2.5 sm:pl-1 sm:pr-2"
         >
           <span
             aria-hidden="true"
-            className="flex h-9 w-9 items-center justify-center rounded-2xl bg-[#0A0A0A] text-[#FFFFFF]"
+            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#0A0A0A] text-[#FFFFFF] sm:h-9 sm:w-9 sm:rounded-2xl"
           >
             <svg
               viewBox="0 0 24 24"
-              className="h-4 w-4"
+              className="h-3.5 w-3.5 sm:h-4 sm:w-4"
               fill="none"
               aria-hidden="true"
             >
@@ -36,7 +36,7 @@ export function Navbar() {
               <rect x="3" y="14" width="18" height="6" rx="2" fill="#FE5139" />
             </svg>
           </span>
-          <span className="font-heading text-base font-bold tracking-tight sm:text-lg">
+          <span className="whitespace-nowrap font-heading text-sm font-bold tracking-tight sm:text-lg">
             Build My Site
           </span>
         </a>
@@ -58,13 +58,13 @@ export function Navbar() {
         </nav>
 
         {/* Right actions: persistent CTA pill + mobile drawer toggle */}
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <a
             href="#enquiry"
-            className="group inline-flex items-center gap-1.5 rounded-full bg-[#0A0A0A] px-4 py-2.5 text-xs font-medium text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#983BFF] sm:px-5 sm:text-sm"
+            className="group inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full bg-[#0A0A0A] px-3 py-2 text-[11px] font-medium text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#983BFF] sm:gap-1.5 sm:px-5 sm:py-2.5 sm:text-sm"
           >
             <span>Start a project</span>
-            <ArrowUpRight className="h-3.5 w-3.5 text-[#E7FD3A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#FFFFFF]" />
+            <ArrowUpRight className="h-3 w-3 text-[#E7FD3A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#FFFFFF] sm:h-3.5 sm:w-3.5" />
           </a>
           <NavbarMobileDrawer links={NAV_LINKS} />
         </div>

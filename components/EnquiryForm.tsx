@@ -92,7 +92,7 @@ export function EnquiryForm() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-3xl border border-white/12 bg-[#111111] p-6 text-left sm:p-8"
+      className="rounded-3xl border border-white/12 bg-[#111111] p-5 text-left sm:p-8"
     >
       <div className="space-y-5">
         {/* Name */}
@@ -117,7 +117,7 @@ export function EnquiryForm() {
             placeholder="Your name"
             aria-invalid={Boolean(errors.name)}
             aria-describedby={errors.name ? "enquiry-name-error" : undefined}
-            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-sm text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none ${
+            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm ${
               errors.name ? "border-[#FE5139]" : "border-white/15"
             }`}
           />
@@ -158,7 +158,7 @@ export function EnquiryForm() {
             aria-describedby={
               errors.businessType ? "enquiry-business-error" : undefined
             }
-            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-sm text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none ${
+            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm ${
               errors.businessType ? "border-[#FE5139]" : "border-white/15"
             }`}
           />
@@ -197,7 +197,7 @@ export function EnquiryForm() {
             aria-describedby={
               errors.packageName ? "enquiry-package-error" : undefined
             }
-            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-sm text-[#FFFFFF] transition-colors focus:border-[#E7FD3A] focus:outline-none ${
+            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm ${
               errors.packageName ? "border-[#FE5139]" : "border-white/15"
             }`}
           >
@@ -241,7 +241,7 @@ export function EnquiryForm() {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Share anything helpful about your website idea..."
-            className="w-full resize-none rounded-2xl border border-white/15 bg-[#0A0A0A] px-4 py-3 text-sm text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none"
+            className="w-full resize-none rounded-2xl border border-white/15 bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm"
           />
         </div>
 

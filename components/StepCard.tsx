@@ -23,15 +23,15 @@ export function StepCard({
   accent = "coral",
 }: StepCardProps) {
   return (
-    <article className="group flex flex-col justify-between rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-7 text-[#0A0A0A] shadow-soft transition-all duration-300 hover:scale-[1.01] hover:border-[#0A0A0A]/30 sm:p-8">
+    <article className="group flex flex-col justify-between rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-6 text-[#0A0A0A] shadow-soft transition-all duration-300 hover:scale-[1.01] hover:border-[#0A0A0A]/30 sm:p-8">
       <div
-        className={`mb-10 flex h-14 w-14 items-center justify-center rounded-full font-heading text-xl font-bold transition-transform duration-300 group-hover:scale-105 ${STEP_CIRCLE_CLASSES[accent]}`}
+        className={`mb-6 flex h-12 w-12 items-center justify-center rounded-full font-heading text-lg font-bold transition-transform duration-300 group-hover:scale-105 sm:mb-10 sm:h-14 sm:w-14 sm:text-xl ${STEP_CIRCLE_CLASSES[accent]}`}
       >
         {stepNumber}
       </div>
 
       <div>
-        <h3 className="font-heading text-2xl font-bold tracking-tight">
+        <h3 className="font-heading text-xl font-bold tracking-tight sm:text-2xl">
           {title}
         </h3>
         <p className="mt-2.5 text-sm leading-relaxed text-[#525252] sm:text-base">

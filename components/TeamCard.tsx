@@ -27,20 +27,20 @@ export function TeamCard({
   avatarTone = "violet",
 }: TeamCardProps) {
   return (
-    <article className="group flex flex-col items-center rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-8 text-center text-[#0A0A0A] shadow-soft transition-all duration-300 hover:scale-[1.01] hover:border-[#0A0A0A]/30 sm:p-10">
+    <article className="group flex flex-col items-center rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-6 text-center text-[#0A0A0A] shadow-soft transition-all duration-300 hover:scale-[1.01] hover:border-[#0A0A0A]/30 sm:p-10">
       <div
         aria-hidden="true"
-        className={`flex h-24 w-24 items-center justify-center rounded-3xl font-heading text-2xl font-bold tracking-tight shadow-tile transition-transform duration-300 group-hover:-translate-y-1 ${AVATAR_TONES[avatarTone]}`}
+        className={`flex h-20 w-20 items-center justify-center rounded-3xl font-heading text-xl font-bold tracking-tight shadow-tile transition-transform duration-300 group-hover:-translate-y-1 sm:h-24 sm:w-24 sm:text-2xl ${AVATAR_TONES[avatarTone]}`}
       >
         {initials}
       </div>
 
-      <h3 className="mt-6 font-heading text-2xl font-bold tracking-tight">
+      <h3 className="mt-5 font-heading text-xl font-bold tracking-tight sm:mt-6 sm:text-2xl">
         {name}
       </h3>
       <p className="mt-1 text-sm font-medium text-[#525252]">{role}</p>
 
-      <div className="mt-6 flex items-center justify-center gap-3">
+      <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 sm:mt-6 sm:gap-3">
         <a
           href={instagramUrl}
           target="_blank"

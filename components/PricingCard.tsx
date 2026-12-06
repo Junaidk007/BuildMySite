@@ -23,13 +23,13 @@ export function PricingCard({
 }: PricingCardProps) {
   return (
     <article
-      className={`group flex h-full flex-col justify-between rounded-3xl border bg-[#FFFFFF] p-7 text-[#0A0A0A] shadow-soft transition-all duration-300 hover:scale-[1.01] sm:p-9 ${
+      className={`group flex h-full flex-col justify-between rounded-3xl border bg-[#FFFFFF] p-5 text-[#0A0A0A] shadow-soft transition-all duration-300 hover:scale-[1.01] sm:p-8 md:p-9 ${
         featured ? "border-[#983BFF] ring-2 ring-[#983BFF]/20" : "border-[#E5E5E5]"
       }`}
     >
       <div>
-        <div className="flex items-start justify-between gap-3">
-          <h3 className="font-heading text-2xl font-bold tracking-tight">
+        <div className="flex flex-wrap items-start justify-between gap-2.5">
+          <h3 className="font-heading text-xl font-bold tracking-tight sm:text-2xl">
             {name}
           </h3>
           {tag && (
@@ -39,11 +39,11 @@ export function PricingCard({
           )}
         </div>
 
-        <div className="mt-6 flex items-baseline gap-2.5 border-b border-[#E5E5E5] pb-6">
-          <span className="font-heading text-4xl font-bold tracking-tight sm:text-5xl">
+        <div className="mt-5 flex flex-wrap items-baseline gap-2 border-b border-[#E5E5E5] pb-5 sm:mt-6 sm:gap-2.5 sm:pb-6">
+          <span className="font-heading text-3xl font-bold tracking-tight sm:text-5xl">
             {price}
           </span>
-          <span className="text-sm font-medium text-[#525252]">
+          <span className="text-xs font-medium text-[#525252] sm:text-sm">
             {paymentType}
           </span>
         </div>

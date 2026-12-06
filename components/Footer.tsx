@@ -19,9 +19,9 @@ export function Footer() {
   );
 
   return (
-    <footer className="overflow-hidden border-t border-white/12 bg-[#0A0A0A] pt-16 text-[#FFFFFF]">
+    <footer className="overflow-hidden border-t border-white/12 bg-[#0A0A0A] pt-12 text-[#FFFFFF] sm:pt-16">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
-        <div className="grid grid-cols-1 gap-12 pb-14 md:grid-cols-12">
+        <div className="grid grid-cols-1 gap-8 pb-10 sm:gap-12 sm:pb-14 md:grid-cols-12">
           {/* Brand column */}
           <div className="md:col-span-5">
             <a
@@ -77,12 +77,12 @@ export function Footer() {
             <h2 className="font-heading text-xs font-semibold uppercase tracking-[0.18em] text-[#A3A3A3]">
               Contact &amp; Socials
             </h2>
-            <div className="mt-4 flex flex-col items-start gap-3">
+            <div className="mt-4 flex flex-col items-stretch gap-3 sm:items-start">
               <a
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-[#111111] px-4 py-2.5 text-sm font-medium text-[#FFFFFF] transition-colors hover:border-[#E7FD3A]"
+                className="inline-flex items-center justify-center gap-2.5 rounded-full border border-white/15 bg-[#111111] px-4 py-2.5 text-sm font-medium text-[#FFFFFF] transition-colors hover:border-[#E7FD3A] sm:justify-start"
               >
                 <WhatsAppIcon className="h-4 w-4 text-[#E7FD3A]" />
                 <span>+91 78807 31177</span>
@@ -92,7 +92,7 @@ export function Footer() {
                 href="https://www.instagram.com/build_mysitein123/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-[#111111] px-4 py-2.5 text-sm font-medium text-[#FFFFFF] transition-colors hover:border-[#FE5139]"
+                className="inline-flex items-center justify-center gap-2.5 rounded-full border border-white/15 bg-[#111111] px-4 py-2.5 text-sm font-medium text-[#FFFFFF] transition-colors hover:border-[#FE5139] sm:justify-start"
               >
                 <InstagramIcon className="h-4 w-4 text-[#FE5139]" aria-hidden="true" />
                 <span>@build_mysitein123</span>
@@ -104,9 +104,9 @@ export function Footer() {
         {/* Oversized faded wordmark across bottom */}
         <div
           aria-hidden="true"
-          className="select-none border-t border-white/10 pt-8 pb-6 text-center"
+          className="select-none border-t border-white/10 pt-6 pb-5 text-center sm:pt-8 sm:pb-6"
         >
-          <p className="font-heading text-[clamp(2.5rem,11vw,8.5rem)] font-bold leading-none tracking-[-0.04em] text-[#FFFFFF]/[0.07]">
+          <p className="whitespace-nowrap font-heading text-[clamp(2rem,11.5vw,8.5rem)] font-bold leading-none tracking-[-0.04em] text-[#FFFFFF]/[0.07]">
             BUILD MY SITE
           </p>
         </div>

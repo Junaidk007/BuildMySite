@@ -24,10 +24,10 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden bg-dot-light pt-20 pb-24 md:pt-28 md:pb-32"
+      className="relative overflow-hidden bg-dot-light pt-10 pb-16 sm:pt-16 sm:pb-24 md:pt-28 md:pb-32"
     >
       <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6">
-        {/* Floating app-icon tiles (3 visible on mobile, 6 on desktop) */}
+        {/* Desktop floating app-icon tiles (6 scattered around the hero) */}
         <FloatingTile
           label="Phone contact"
           tone="black"
@@ -43,12 +43,13 @@ export function Hero() {
         <FloatingTile
           label="WhatsApp integration"
           tone="lime"
+          hideOnMobile
           parallaxStrength={22}
           floatDuration={5.8}
           floatDelay={0.6}
-          className="absolute left-3 -top-12 md:left-4 md:top-36 lg:left-8"
+          className="absolute left-4 top-36 lg:left-8"
         >
-          <WhatsAppIcon className="h-7 w-7 md:h-8 md:w-8" />
+          <WhatsAppIcon className="h-8 w-8" />
         </FloatingTile>
 
         <FloatingTile
@@ -66,12 +67,13 @@ export function Hero() {
         <FloatingTile
           label="Online store cart"
           tone="violet"
+          hideOnMobile
           parallaxStrength={20}
           floatDuration={5.2}
           floatDelay={0.3}
-          className="absolute right-3 -top-12 md:right-8 md:top-6 lg:right-20"
+          className="absolute right-8 top-6 lg:right-20"
         >
-          <ShoppingCart className="h-6 w-6 md:h-7 md:w-7" strokeWidth={1.8} />
+          <ShoppingCart className="h-7 w-7" strokeWidth={1.8} />
         </FloatingTile>
 
         <FloatingTile
@@ -89,13 +91,45 @@ export function Hero() {
         <FloatingTile
           label="Mobile responsive design"
           tone="black"
+          hideOnMobile
           parallaxStrength={24}
           floatDuration={5.5}
           floatDelay={1.4}
-          className="absolute -bottom-14 right-4 md:bottom-0 md:right-16 lg:right-28"
+          className="absolute bottom-0 right-16 lg:right-28"
         >
-          <Smartphone className="h-6 w-6 text-[#FE5139] md:h-7 md:w-7" strokeWidth={1.8} />
+          <Smartphone className="h-7 w-7 text-[#FE5139]" strokeWidth={1.8} />
         </FloatingTile>
+
+        {/* Mobile floating tile strip (3 tiles cleanly positioned above copy) */}
+        <div
+          aria-hidden="true"
+          className="mb-7 flex items-center justify-center gap-4 md:hidden"
+        >
+          <FloatingTile
+            label="WhatsApp integration"
+            tone="lime"
+            floatDuration={5.6}
+            floatDelay={0.2}
+          >
+            <WhatsAppIcon className="h-6 w-6" />
+          </FloatingTile>
+          <FloatingTile
+            label="Online store cart"
+            tone="violet"
+            floatDuration={5.2}
+            floatDelay={0.7}
+          >
+            <ShoppingCart className="h-6 w-6" strokeWidth={1.8} />
+          </FloatingTile>
+          <FloatingTile
+            label="Mobile responsive design"
+            tone="black"
+            floatDuration={5.8}
+            floatDelay={1.1}
+          >
+            <Smartphone className="h-6 w-6 text-[#FE5139]" strokeWidth={1.8} />
+          </FloatingTile>
+        </div>
 
         {/* Centered hero copy & actions */}
         <Reveal className="relative z-10 mx-auto flex max-w-3xl flex-col items-center text-center">
@@ -107,23 +141,23 @@ export function Hero() {
             <span>Websites for small businesses</span>
           </span> */}
 
-          <h1 className="font-heading text-4xl font-bold leading-[1.02] tracking-[-0.04em] text-[#0A0A0A] sm:text-6xl md:text-7xl">
+          <h1 className="font-heading text-[2.2rem] font-bold leading-[1.06] tracking-[-0.04em] text-[#0A0A0A] sm:text-6xl md:text-7xl">
             Your business, online.{" "}
-            <span className="inline-block rounded-2xl bg-[#E7FD3A] px-3 py-0.5 text-[#0A0A0A]">
+            <span className="mt-1 inline-block rounded-xl bg-[#E7FD3A] px-2.5 py-0.5 text-[#0A0A0A] sm:mt-0 sm:rounded-2xl sm:px-3">
               No drama.
             </span>
           </h1>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-[#525252] sm:text-lg">
+          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-[#525252] sm:mt-6 sm:text-lg">
             We help small businesses build a professional online presence
             through affordable websites, custom digital solutions and reliable
             ongoing support.
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
+          <div className="mt-7 flex w-full max-w-sm flex-col items-stretch justify-center gap-3 sm:mt-9 sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:gap-3.5">
             <a
               href="#enquiry"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#0A0A0A] px-7 py-3.5 text-sm font-medium text-[#FFFFFF] shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#983BFF]"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#0A0A0A] px-6 py-3.5 text-sm font-medium text-[#FFFFFF] shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#983BFF] sm:w-auto sm:px-7"
             >
               <span>Start a project</span>
               <ArrowUpRight className="h-4 w-4 text-[#E7FD3A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#FFFFFF]" />
@@ -133,7 +167,7 @@ export function Hero() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-full border border-[#0A0A0A] bg-[#FFFFFF] px-7 py-3.5 text-sm font-medium text-[#0A0A0A] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#E7FD3A]"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#0A0A0A] bg-[#FFFFFF] px-6 py-3.5 text-sm font-medium text-[#0A0A0A] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#E7FD3A] sm:w-auto sm:px-7"
             >
               <WhatsAppIcon className="h-4 w-4" />
               <span>Chat on WhatsApp</span>
@@ -141,11 +175,11 @@ export function Hero() {
           </div>
 
           {/* Rotating circular sticker badge */}
-          <div className="mt-12 flex justify-center md:mt-14">
+          <div className="mt-10 flex justify-center sm:mt-12 md:mt-14">
             <a
               href="#pricing"
               aria-label="Starting at ₹2,999, one-time payment. View pricing."
-              className="group relative flex h-32 w-32 items-center justify-center rounded-full border-2 border-[#0A0A0A] bg-[#983BFF] shadow-tile transition-transform duration-200 hover:scale-105"
+              className="group relative flex h-28 w-28 items-center justify-center rounded-full border-2 border-[#0A0A0A] bg-[#983BFF] shadow-tile transition-transform duration-200 hover:scale-105 sm:h-32 sm:w-32"
             >
               <svg
                 viewBox="0 0 140 140"
@@ -173,8 +207,8 @@ export function Hero() {
                   </textPath>
                 </text>
               </svg>
-              <span className="absolute flex h-11 w-11 items-center justify-center rounded-full border border-[#0A0A0A] bg-[#E7FD3A] text-[#0A0A0A] transition-transform duration-200 group-hover:rotate-12">
-                <ArrowDownRight className="h-5 w-5" />
+              <span className="absolute flex h-10 w-10 items-center justify-center rounded-full border border-[#0A0A0A] bg-[#E7FD3A] text-[#0A0A0A] transition-transform duration-200 group-hover:rotate-12 sm:h-11 sm:w-11">
+                <ArrowDownRight className="h-4 w-4 sm:h-5 sm:w-5" />
               </span>
             </a>
           </div>

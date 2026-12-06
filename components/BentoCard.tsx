@@ -52,20 +52,20 @@ export function BentoCard({
 
   return (
     <article
-      className={`group flex flex-col justify-between rounded-3xl border p-7 transition-all duration-300 hover:scale-[1.01] sm:p-8 ${
+      className={`group flex flex-col justify-between rounded-3xl border p-6 transition-all duration-300 hover:scale-[1.01] sm:p-8 ${
         isDark
           ? `border-white/15 bg-[#111111] text-[#FFFFFF] ${ACCENT_HOVER_DARK[accent]}`
           : `border-[#E5E5E5] bg-[#FFFFFF] text-[#0A0A0A] shadow-soft ${ACCENT_HOVER_LIGHT[accent]}`
       } ${className}`}
     >
       <div
-        className={`mb-8 flex h-12 w-12 items-center justify-center rounded-2xl border transition-transform duration-300 group-hover:-translate-y-0.5 ${iconClass}`}
+        className={`mb-6 flex h-11 w-11 items-center justify-center rounded-2xl border transition-transform duration-300 group-hover:-translate-y-0.5 sm:mb-8 sm:h-12 sm:w-12 ${iconClass}`}
       >
         {icon}
       </div>
 
       <div>
-        <h3 className="font-heading text-xl font-bold tracking-tight sm:text-2xl">
+        <h3 className="font-heading text-lg font-bold tracking-tight sm:text-2xl">
           {title}
         </h3>
         <p

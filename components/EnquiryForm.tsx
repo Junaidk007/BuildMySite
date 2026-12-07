@@ -1,20 +1,21 @@
 "use client";
 
-import { AlertCircle, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
+import { siteData } from "@/lib/data";
 import {
   buildProjectEnquiryMessage,
   buildWhatsAppLink,
 } from "@/lib/whatsapp";
-import { WhatsAppIcon } from "./WhatsAppIcon";
+import {
+  ArrowOutwardMuiIcon,
+  ErrorMuiIcon,
+  SuccessMuiIcon,
+  WhatsAppFaIcon,
+} from "./Icons";
 
-const PACKAGE_OPTIONS = [
-  "Your Online Presence",
-  "E-Commerce Website",
-  "Not sure",
-] as const;
+const PACKAGE_OPTIONS = siteData.enquiry.packageOptions;
 
-type PackageOption = (typeof PACKAGE_OPTIONS)[number] | "";
+type PackageOption = string;
 
 interface FormErrors {
   name?: string;
@@ -39,10 +40,7 @@ export function EnquiryForm() {
     const handlePackageSelect = (event: Event) => {
       const customEvent = event as CustomEvent<string>;
       const selected = customEvent.detail;
-      if (
-        selected === "Your Online Presence" ||
-        selected === "E-Commerce Website"
-      ) {
+      if (PACKAGE_OPTIONS.includes(selected)) {
         setPackageName(selected);
         setErrors((prev) => ({ ...prev, packageName: undefined }));
       }
@@ -92,16 +90,16 @@ export function EnquiryForm() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-3xl border border-white/12 bg-[#111111] p-5 text-left sm:p-8"
+      className="rounded-3xl border-2 border-[#E2FF00] bg-[#111111] p-5 text-left shadow-pop-lime sm:p-8"
     >
       <div className="space-y-5">
         {/* Name */}
         <div>
           <label
             htmlFor="enquiry-name"
-            className="mb-2 block text-sm font-medium text-[#FFFFFF]"
+            className="mb-2 block text-sm font-semibold text-[#FFFFFF]"
           >
-            Name <span className="text-[#A3A3A3]">*</span>
+            Name <span className="text-[#E2FF00]">*</span>
           </label>
           <input
             id="enquiry-name"
@@ -117,17 +115,17 @@ export function EnquiryForm() {
             placeholder="Your name"
             aria-invalid={Boolean(errors.name)}
             aria-describedby={errors.name ? "enquiry-name-error" : undefined}
-            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm ${
-              errors.name ? "border-[#FE5139]" : "border-white/15"
+            className={`w-full rounded-2xl border-2 bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E2FF00] focus:outline-none sm:text-sm ${
+              errors.name ? "border-[#FF3B1F]" : "border-white/20"
             }`}
           />
           {errors.name && (
             <p
               id="enquiry-name-error"
               role="alert"
-              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-[#FFFFFF]"
+              className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-[#FFFFFF]"
             >
-              <AlertCircle className="h-3.5 w-3.5 shrink-0 text-[#FE5139]" aria-hidden="true" />
+              <ErrorMuiIcon className="h-4 w-4 shrink-0 text-[#FF3B1F]" />
               <span>{errors.name}</span>
             </p>
           )}
@@ -137,9 +135,9 @@ export function EnquiryForm() {
         <div>
           <label
             htmlFor="enquiry-business"
-            className="mb-2 block text-sm font-medium text-[#FFFFFF]"
+            className="mb-2 block text-sm font-semibold text-[#FFFFFF]"
           >
-            Business type <span className="text-[#A3A3A3]">*</span>
+            Business type <span className="text-[#E2FF00]">*</span>
           </label>
           <input
             id="enquiry-business"
@@ -158,17 +156,17 @@ export function EnquiryForm() {
             aria-describedby={
               errors.businessType ? "enquiry-business-error" : undefined
             }
-            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm ${
-              errors.businessType ? "border-[#FE5139]" : "border-white/15"
+            className={`w-full rounded-2xl border-2 bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E2FF00] focus:outline-none sm:text-sm ${
+              errors.businessType ? "border-[#FF3B1F]" : "border-white/20"
             }`}
           />
           {errors.businessType && (
             <p
               id="enquiry-business-error"
               role="alert"
-              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-[#FFFFFF]"
+              className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-[#FFFFFF]"
             >
-              <AlertCircle className="h-3.5 w-3.5 shrink-0 text-[#FE5139]" aria-hidden="true" />
+              <ErrorMuiIcon className="h-4 w-4 shrink-0 text-[#FF3B1F]" />
               <span>{errors.businessType}</span>
             </p>
           )}
@@ -178,9 +176,9 @@ export function EnquiryForm() {
         <div>
           <label
             htmlFor="enquiry-package"
-            className="mb-2 block text-sm font-medium text-[#FFFFFF]"
+            className="mb-2 block text-sm font-semibold text-[#FFFFFF]"
           >
-            Package <span className="text-[#A3A3A3]">*</span>
+            Package <span className="text-[#E2FF00]">*</span>
           </label>
           <select
             id="enquiry-package"
@@ -197,8 +195,8 @@ export function EnquiryForm() {
             aria-describedby={
               errors.packageName ? "enquiry-package-error" : undefined
             }
-            className={`w-full rounded-2xl border bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm ${
-              errors.packageName ? "border-[#FE5139]" : "border-white/15"
+            className={`w-full rounded-2xl border-2 bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] transition-colors focus:border-[#E2FF00] focus:outline-none sm:text-sm ${
+              errors.packageName ? "border-[#FF3B1F]" : "border-white/20"
             }`}
           >
             <option value="" disabled className="bg-[#0A0A0A] text-[#A3A3A3]">
@@ -218,9 +216,9 @@ export function EnquiryForm() {
             <p
               id="enquiry-package-error"
               role="alert"
-              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-[#FFFFFF]"
+              className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-[#FFFFFF]"
             >
-              <AlertCircle className="h-3.5 w-3.5 shrink-0 text-[#FE5139]" aria-hidden="true" />
+              <ErrorMuiIcon className="h-4 w-4 shrink-0 text-[#FF3B1F]" />
               <span>{errors.packageName}</span>
             </p>
           )}
@@ -230,7 +228,7 @@ export function EnquiryForm() {
         <div>
           <label
             htmlFor="enquiry-message"
-            className="mb-2 block text-sm font-medium text-[#FFFFFF]"
+            className="mb-2 block text-sm font-semibold text-[#FFFFFF]"
           >
             Message <span className="text-xs text-[#A3A3A3]">(optional)</span>
           </label>
@@ -241,36 +239,33 @@ export function EnquiryForm() {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Share anything helpful about your website idea..."
-            className="w-full resize-none rounded-2xl border border-white/15 bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E7FD3A] focus:outline-none sm:text-sm"
+            className="w-full resize-none rounded-2xl border-2 border-white/20 bg-[#0A0A0A] px-4 py-3 text-base text-[#FFFFFF] placeholder:text-[#A3A3A3] transition-colors focus:border-[#E2FF00] focus:outline-none sm:text-sm"
           />
         </div>
 
         <button
           type="submit"
-          className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#E7FD3A] px-7 py-3.5 text-sm font-semibold text-[#0A0A0A] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FFFFFF]"
+          className="group inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-[#0A0A0A] bg-[#E2FF00] px-7 py-3.5 text-sm font-bold text-[#0A0A0A] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#8B1DFF] hover:text-[#FFFFFF]"
         >
-          <WhatsAppIcon className="h-4 w-4" />
+          <WhatsAppFaIcon className="h-4 w-4" />
           <span>Send on WhatsApp</span>
-          <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          <ArrowOutwardMuiIcon className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </button>
 
         {submittedUrl && (
           <div
             role="status"
             aria-live="polite"
-            className="flex items-start gap-2.5 rounded-2xl border border-[#E7FD3A]/50 bg-[#0A0A0A] p-4 text-sm text-[#FFFFFF]"
+            className="flex items-start gap-2.5 rounded-2xl border-2 border-[#E2FF00] bg-[#0A0A0A] p-4 text-sm text-[#FFFFFF]"
           >
-            <CheckCircle2
-              className="mt-0.5 h-4 w-4 shrink-0 text-[#E7FD3A]"
-              aria-hidden="true"
-            />
+            <SuccessMuiIcon className="mt-0.5 h-5 w-5 shrink-0 text-[#E2FF00]" />
             <p>
               Opening WhatsApp...{" "}
               <a
                 href={submittedUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-semibold text-[#E7FD3A] underline underline-offset-4 hover:text-[#FFFFFF]"
+                className="font-semibold text-[#E2FF00] underline underline-offset-4 hover:text-[#FFFFFF]"
               >
                 If nothing opened, tap here
               </a>

@@ -1,7 +1,12 @@
+import { config } from "@fortawesome/fontawesome-svg-core";
+import "@fortawesome/fontawesome-svg-core/styles.css";
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import { CustomCursor } from "@/components/CustomCursor";
+import { siteData } from "@/lib/data";
 import "./globals.css";
+
+config.autoAddCss = false;
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -21,13 +26,12 @@ const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://buildmysite.vercel.app"
 ).replace(/\/$/, "");
 
-const siteDescription =
-  "We help small businesses build a professional online presence through affordable websites, custom digital solutions and reliable ongoing support.";
+const { brand, pricing } = siteData;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Build My Site | Affordable Websites for Small Businesses",
-  description: siteDescription,
+  title: brand.seo.title,
+  description: brand.seo.description,
   alternates: {
     canonical: "/",
   },
@@ -37,46 +41,44 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Build My Site | Affordable Websites for Small Businesses",
-    description: siteDescription,
-    siteName: "Build My Site",
+    title: brand.seo.title,
+    description: brand.seo.description,
+    siteName: brand.name,
+    images: [
+      {
+        url: brand.seo.ogImage,
+        width: 1200,
+        height: 630,
+        alt: brand.seo.title,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Build My Site | Affordable Websites for Small Businesses",
-    description: siteDescription,
+    title: brand.seo.title,
+    description: brand.seo.description,
+    images: [brand.seo.ogImage],
   },
 };
 
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Build My Site",
-  description: siteDescription,
+  name: brand.name,
+  description: brand.seo.description,
   url: siteUrl,
-  telephone: "+917880731177",
-  sameAs: ["https://www.instagram.com/build_mysitein123/"],
+  telephone: brand.telephone,
+  sameAs: [brand.instagramUrl],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Website Packages",
-    itemListElement: [
-      {
-        "@type": "Offer",
-        name: "Your Online Presence",
-        description:
-          "Up to 5 pages (Home, About, Services, Gallery, Contact), business introduction and services, WhatsApp integration, contact details, mobile responsive, basic SEO, and 3 revision rounds.",
-        price: "2999",
-        priceCurrency: "INR",
-      },
-      {
-        "@type": "Offer",
-        name: "E-Commerce Website",
-        description:
-          "Up to 7 pages, e-commerce, WhatsApp integration, booking / enquiry functionality, mobile responsive, SEO, and 5 revision rounds.",
-        price: "5999",
-        priceCurrency: "INR",
-      },
-    ],
+    itemListElement: pricing.packages.map((pkg) => ({
+      "@type": "Offer",
+      name: pkg.name,
+      description: pkg.schemaDescription,
+      price: pkg.numericPrice,
+      priceCurrency: pkg.currency,
+    })),
   },
 };
 
@@ -90,7 +92,7 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable}`}
     >
-      <body className="min-h-screen bg-[#F5F5F5] text-[#0A0A0A] font-sans antialiased selection:bg-[#0A0A0A] selection:text-[#FFFFFF]">
+      <body className="min-h-screen bg-dot-light text-[#0A0A0A] font-sans antialiased selection:bg-[#E2FF00] selection:text-[#0A0A0A]">
         <CustomCursor />
         <script
           type="application/ld+json"

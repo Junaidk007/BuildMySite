@@ -1,8 +1,8 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
+import { CloseMuiIcon, MenuMuiIcon } from "./Icons";
 
 interface NavLinkItem {
   label: string;
@@ -41,9 +41,13 @@ export function NavbarMobileDrawer({ links }: NavbarMobileDrawerProps) {
         aria-expanded={isOpen}
         aria-controls="mobile-nav-drawer"
         aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E5E5E5] bg-[#FFFFFF] text-[#0A0A0A] transition-colors hover:bg-[#F5F5F5] sm:h-10 sm:w-10"
+        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-[#0A0A0A] bg-[#E2FF00] text-[#0A0A0A] transition-colors hover:bg-[#FF3B1F] sm:h-10 sm:w-10"
       >
-        {isOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+        {isOpen ? (
+          <CloseMuiIcon className="h-5 w-5" />
+        ) : (
+          <MenuMuiIcon className="h-5 w-5" />
+        )}
       </button>
 
       <AnimatePresence>
@@ -54,7 +58,7 @@ export function NavbarMobileDrawer({ links }: NavbarMobileDrawerProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="absolute left-0 right-0 top-[calc(100%+0.625rem)] rounded-3xl border border-[#E5E5E5] bg-[#FFFFFF] p-3 shadow-soft"
+            className="absolute left-0 right-0 top-[calc(100%+0.75rem)] rounded-3xl border-2 border-[#0A0A0A] bg-[#FFFFFF] p-3 shadow-tile"
           >
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
               {links.map((link) => (
@@ -62,7 +66,7 @@ export function NavbarMobileDrawer({ links }: NavbarMobileDrawerProps) {
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="rounded-2xl px-4 py-3 text-base font-medium text-[#0A0A0A] transition-colors hover:bg-[#F5F5F5]"
+                  className="rounded-2xl px-4 py-3 text-base font-semibold text-[#0A0A0A] transition-colors hover:bg-[#E2FF00]"
                 >
                   {link.label}
                 </a>

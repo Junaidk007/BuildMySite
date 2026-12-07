@@ -22,17 +22,17 @@ interface FloatingTileProps {
 }
 
 const TONE_CLASSES: Record<TileTone, string> = {
-  white: "bg-[#FFFFFF] text-[#0A0A0A] border border-[#E5E5E5]",
-  black: "bg-[#0A0A0A] text-[#FFFFFF] border border-[#0A0A0A]",
-  grey: "bg-[#E5E5E5] text-[#0A0A0A] border border-[#E5E5E5]",
-  coral: "bg-[#FE5139] text-[#0A0A0A] border border-[#0A0A0A]/15",
-  violet: "bg-[#983BFF] text-[#FFFFFF] border border-[#983BFF]",
-  lime: "bg-[#E7FD3A] text-[#0A0A0A] border border-[#0A0A0A]/15",
+  white: "bg-[#FFFFFF] text-[#0A0A0A] border-2 border-[#0A0A0A]",
+  black: "bg-[#0A0A0A] text-[#FFFFFF] border-2 border-[#0A0A0A]",
+  grey: "bg-[#FAFAFA] text-[#0A0A0A] border-2 border-[#0A0A0A]",
+  coral: "bg-[#FF3B1F] text-[#0A0A0A] border-2 border-[#0A0A0A]",
+  violet: "bg-[#8B1DFF] text-[#FFFFFF] border-2 border-[#0A0A0A]",
+  lime: "bg-[#E2FF00] text-[#0A0A0A] border-2 border-[#0A0A0A]",
 };
 
 /**
- * Floating monochrome squircle tile for the Hero section.
- * Features a slow staggered vertical float and subtle pointer parallax.
+ * Floating squircle tile for the Hero section with bold studio border/shadow,
+ * staggered vertical float, and pointer parallax.
  */
 export function FloatingTile({
   children,

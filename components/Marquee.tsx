@@ -1,37 +1,36 @@
 "use client";
 
-const MARQUEE_ITEMS = [
-  "WHATSAPP INTEGRATION",
-  "MOBILE RESPONSIVE",
-  "SEO READY",
-  "ENQUIRY & BOOKING",
-  "E-COMMERCE",
-  "REVISION ROUNDS INCLUDED",
-];
+import { siteData } from "@/lib/data";
 
-const DOT_COLORS = ["#FE5139", "#983BFF", "#E7FD3A"];
+const DOT_COLORS = ["#E2FF00", "#8B1DFF", "#FF3B1F"];
 
 /**
- * Thin full-bleed black auto-scrolling marquee strip with poppy accent dots.
+ * Jet black auto-scrolling marquee strip with a Hyper Violet outline
+ * and poppy accent separator dots.
  */
 export function Marquee() {
+  const { items } = siteData.marquee;
+
   return (
     <div
       aria-label="Capabilities highlight"
-      className="w-full overflow-hidden border-y border-white/15 bg-[#0A0A0A] py-4 text-[#FFFFFF]"
+      className="w-full overflow-hidden border-y-2 border-[#8B1DFF] bg-[#0A0A0A] py-4 text-[#FFFFFF]"
     >
       <div className="flex w-max animate-marquee whitespace-nowrap hover:[animation-play-state:paused]">
         {[0, 1, 2, 3].map((copyIndex) => (
           <span
             key={copyIndex}
             aria-hidden={copyIndex > 0}
-            className="font-heading inline-flex items-center text-xs font-semibold uppercase tracking-[0.22em] text-[#FFFFFF] sm:text-sm"
+            className="font-heading inline-flex items-center text-xs font-bold uppercase tracking-[0.22em] text-[#FFFFFF] sm:text-sm"
           >
-            {MARQUEE_ITEMS.map((item, itemIdx) => (
-              <span key={`${copyIndex}-${item}`} className="inline-flex items-center">
+            {items.map((item, itemIdx) => (
+              <span
+                key={`${copyIndex}-${item}`}
+                className="inline-flex items-center"
+              >
                 <span>{item}</span>
                 <span
-                  className="mx-4 inline-block h-2 w-2 rounded-full"
+                  className="mx-4 inline-block h-2.5 w-2.5 rounded-full"
                   style={{
                     backgroundColor: DOT_COLORS[itemIdx % DOT_COLORS.length],
                   }}

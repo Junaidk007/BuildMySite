@@ -2,11 +2,12 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useEffect, useState } from "react";
+import { siteData } from "@/lib/data";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
-import { WhatsAppIcon } from "./WhatsAppIcon";
+import { WhatsAppFaIcon } from "./Icons";
 
 /**
- * Floating monochrome WhatsApp button fixed to the bottom-right.
+ * Floating Acid Lime WhatsApp button fixed to the bottom-right.
  * Appears only after the Hero section scrolls out of view.
  */
 export function FloatingWhatsAppButton() {
@@ -29,7 +30,7 @@ export function FloatingWhatsAppButton() {
   }, []);
 
   const whatsappHref = buildWhatsAppLink(
-    "Hi Build My Site! I'd like to enquire about a website for my business."
+    siteData.enquiry.floatingWhatsAppMessage
   );
 
   return (
@@ -40,13 +41,17 @@ export function FloatingWhatsAppButton() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"
-          initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, scale: 0.85, y: 12 }}
+          initial={
+            prefersReducedMotion ? { opacity: 1 } : { opacity: 0, scale: 0.85, y: 12 }
+          }
           animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.85, y: 12 }}
+          exit={
+            prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.85, y: 12 }
+          }
           transition={{ duration: 0.22 }}
-          className="fixed bottom-4 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#0A0A0A] bg-[#E7FD3A] text-[#0A0A0A] shadow-tile transition-transform duration-200 hover:-translate-y-0.5 hover:scale-105 sm:bottom-6 sm:right-6 sm:h-14 sm:w-14"
+          className="fixed bottom-4 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#0A0A0A] bg-[#E2FF00] text-[#0A0A0A] shadow-tile transition-transform duration-200 hover:-translate-y-0.5 hover:scale-105 hover:bg-[#8B1DFF] hover:text-[#FFFFFF] sm:bottom-6 sm:right-6 sm:h-14 sm:w-14"
         >
-          <WhatsAppIcon className="h-5 w-5 sm:h-6 sm:w-6" />
+          <WhatsAppFaIcon className="h-5 w-5 sm:h-6 sm:w-6" />
         </motion.a>
       )}
     </AnimatePresence>

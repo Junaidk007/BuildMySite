@@ -1,0 +1,295 @@
+{
+  "brand": {
+    "name": "Build My Site",
+    "tagline": "Affordable websites for small businesses.",
+    "copyright": "© 2026 Build My Site",
+    "whatsappDisplay": "+91 78807 31177",
+    "telephone": "+917880731177",
+    "instagramHandle": "@build_mysitein123",
+    "instagramUrl": "https://www.instagram.com/build_mysitein123/",
+    "seo": {
+      "title": "Build My Site | Affordable Websites for Small Businesses",
+      "description": "We help small businesses build a professional online presence through affordable websites, custom digital solutions and reliable ongoing support.",
+      "ogImage": "/og-image.png"
+    }
+  },
+  "navigation": {
+    "ctaLabel": "Start a project",
+    "links": [
+      { "label": "Services", "href": "#services" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "Work", "href": "#work" },
+      { "label": "Team", "href": "#team" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Websites for small businesses",
+    "headlineLead": "Your business, online.",
+    "headlineHighlight": "No drama.",
+    "subtext": "We help small businesses build a professional online presence through affordable websites, custom digital solutions and reliable ongoing support.",
+    "primaryCta": "Start a project",
+    "secondaryCta": "Chat on WhatsApp",
+    "badgeText": "Starting at ₹2,999 • One-time payment •",
+    "whatsappMessage": "Hi Build My Site! I'd like to chat about building a website for my business."
+  },
+  "marquee": {
+    "items": [
+      "WHATSAPP INTEGRATION",
+      "MOBILE RESPONSIVE",
+      "SEO READY",
+      "ENQUIRY & BOOKING",
+      "E-COMMERCE",
+      "REVISION ROUNDS INCLUDED"
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "heading": "Everything your business needs to look legit.",
+    "items": [
+      {
+        "id": "business-website",
+        "title": "Business website",
+        "description": "Introduction, services, gallery and contact, all in one clean site.",
+        "icon": "globe",
+        "accent": "lime",
+        "colSpan": 2
+      },
+      {
+        "id": "whatsapp-integration",
+        "title": "WhatsApp integration",
+        "description": "Customers message you in one tap.",
+        "icon": "whatsapp",
+        "accent": "violet",
+        "colSpan": 1
+      },
+      {
+        "id": "mobile-responsive",
+        "title": "Mobile responsive",
+        "description": "Looks sharp on every phone, tablet and laptop.",
+        "icon": "smartphone",
+        "accent": "coral",
+        "colSpan": 1
+      },
+      {
+        "id": "seo",
+        "title": "SEO",
+        "description": "Set up so people can actually find you on Google.",
+        "icon": "search",
+        "accent": "neutral",
+        "colSpan": 2
+      },
+      {
+        "id": "booking-enquiry",
+        "title": "Booking and enquiry",
+        "description": "Capture leads and bookings without extra tools.",
+        "icon": "calendar-check",
+        "accent": "lime",
+        "colSpan": 1
+      },
+      {
+        "id": "ecommerce",
+        "title": "E-commerce",
+        "description": "Sell your products online with a proper store.",
+        "icon": "shopping-bag",
+        "accent": "violet",
+        "colSpan": 2
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "heading": "Simple pricing. Pay once.",
+    "filterNote": "One-time payment • No hidden fees",
+    "ctaLabel": "Get started",
+    "tabs": [
+      { "id": "all", "label": "All packages" },
+      { "id": "business", "label": "Business site" },
+      { "id": "store", "label": "Online store" }
+    ],
+    "packages": [
+      {
+        "id": "business",
+        "name": "Your Online Presence",
+        "price": "₹2,999",
+        "numericPrice": "2999",
+        "currency": "INR",
+        "paymentType": "one-time payment",
+        "featured": false,
+        "schemaDescription": "Up to 5 pages (Home, About, Services, Gallery, Contact), business introduction and services, WhatsApp integration, contact details, mobile responsive, basic SEO, and 3 revision rounds.",
+        "features": [
+          "Up to 5 pages (Home, About, Services, Gallery, Contact)",
+          "Business introduction and services",
+          "WhatsApp integration",
+          "Contact details",
+          "Mobile responsive",
+          "Basic SEO",
+          "3 revision rounds"
+        ]
+      },
+      {
+        "id": "store",
+        "name": "E-Commerce Website",
+        "price": "₹5,999",
+        "numericPrice": "5999",
+        "currency": "INR",
+        "paymentType": "one-time payment",
+        "tag": "For stores",
+        "featured": true,
+        "schemaDescription": "Up to 7 pages, e-commerce, WhatsApp integration, booking / enquiry functionality, mobile responsive, SEO, and 5 revision rounds.",
+        "features": [
+          "Up to 7 pages",
+          "E-commerce",
+          "WhatsApp integration",
+          "Booking / enquiry functionality",
+          "Mobile responsive",
+          "SEO",
+          "5 revision rounds"
+        ]
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "heading": "No drama. Just delivery.",
+    "steps": [
+      {
+        "stepNumber": "1",
+        "title": "Brief",
+        "description": "Tell us what you need. One call is enough to get moving.",
+        "accent": "coral"
+      },
+      {
+        "stepNumber": "2",
+        "title": "Build",
+        "description": "Design, code and AI wired together, with updates along the way.",
+        "accent": "violet"
+      },
+      {
+        "stepNumber": "3",
+        "title": "Launch",
+        "description": "You go live. We stick around for support and upgrades.",
+        "accent": "lime"
+      }
+    ]
+  },
+  "builtToSell": {
+    "eyebrow": "Built to sell",
+    "heading": "Small details that turn visitors into customers.",
+    "items": [
+      {
+        "id": "fewer-options",
+        "title": "Show fewer options",
+        "description": "Too many products at once makes people leave. We put your bestsellers first and keep the rest one tap away.",
+        "icon": "layers",
+        "accent": "coral",
+        "colSpan": 2
+      },
+      {
+        "id": "findable-reels",
+        "title": "Make your reels findable",
+        "description": "Visitors remember how a product looked, not its name. We add a strip of your reels on the homepage, each linking straight to the product.",
+        "icon": "film",
+        "accent": "violet",
+        "colSpan": 1
+      },
+      {
+        "id": "real-customer-photos",
+        "title": "Use real customer photos",
+        "description": "Buyers trust photos from real homes more than studio shots. We place one next to the price.",
+        "icon": "camera",
+        "accent": "lime",
+        "colSpan": 1
+      },
+      {
+        "id": "navbar-that-sells",
+        "title": "A navbar that sells",
+        "description": "One bold Enquire button in the navbar, on every page, always within thumb reach.",
+        "icon": "mouse-pointer-click",
+        "accent": "coral",
+        "colSpan": 2
+      }
+    ]
+  },
+  "samples": {
+    "eyebrow": "Work",
+    "heading": "Recent work.",
+    "ctaLabel": "Open site",
+    "items": [
+      {
+        "id": "little-knot-studio",
+        "title": "Little Knot Studio",
+        "descriptor": "Handmade crochet and custom orders",
+        "url": "https://littleknot.vercel.app/",
+        "imageSrc": "/samples/little-knot-studio.webp",
+        "imageAlt": "Little Knot Studio website preview"
+      },
+      {
+        "id": "sweetsis-co",
+        "title": "SweetSis & Co.",
+        "descriptor": "Luxury artisan bakery and patisserie",
+        "url": "https://sweetsis.netlify.app/",
+        "imageSrc": "/samples/sweetsis-co.webp",
+        "imageAlt": "SweetSis & Co. website preview"
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Team",
+    "heading": "Three minds. Zero mid websites.",
+    "members": [
+      {
+        "id": "junaid-khan",
+        "name": "Junaid Khan",
+        "initials": "JK",
+        "role": "Developer",
+        "avatarTone": "violet",
+        "imageSrc": "/team/junaid-khan.webp",
+        "imageAlt": "Junaid Khan — Developer at Build My Site",
+        "imagePosition": "50% 24%",
+        "instagramUrl": "https://www.instagram.com/junaid.k0007/",
+        "linkedinUrl": "https://www.linkedin.com/in/junaidkhan0007"
+      },
+      {
+        "id": "kanchan-kapri",
+        "name": "Kanchan Kapri",
+        "initials": "KK",
+        "role": "Developer",
+        "avatarTone": "coral",
+        "imageSrc": "/team/kanchan-kapri.webp",
+        "imageAlt": "Kanchan Kapri — Developer at Build My Site",
+        "imagePosition": "46% 36%",
+        "instagramUrl": "https://www.instagram.com/kanchan_the_kitty/",
+        "linkedinUrl": "https://www.linkedin.com/in/kanchan-kapri/"
+      },
+      {
+        "id": "Bhaskar-kapri",
+        "name": "Bhaskar Kapri",
+        "initials": "BK",
+        "role": "Marketing",
+        "avatarTone": "lime",
+        "imageSrc": "/team/bhaskar-kapri.webp",
+        "imageAlt": "Bhaskar Kapri — Marketing at Build My Site",
+        "imagePosition": "43% 12%",
+        "instagramUrl": "https://www.instagram.com/kanchan_the_kitty/",
+        "linkedinUrl": "https://www.linkedin.com/in/kanchan-kapri/"
+      }
+    ]
+  },
+  "enquiry": {
+    "eyebrow": "Start a project",
+    "heading": "Ready to get your website?",
+    "subtext": "Send us a quick enquiry. It opens straight in WhatsApp.",
+    "whatsappCta": "Chat on WhatsApp",
+    "whatsappMessage": "Hi Build My Site! I'd like to discuss a website for my business.",
+    "floatingWhatsAppMessage": "Hi Build My Site! I'd like to enquire about a website for my business.",
+    "packageOptions": [
+      "Your Online Presence",
+      "E-Commerce Website",
+      "Not sure"
+    ]
+  },
+  "footer": {
+    "wordmark": "BUILD MY SITE",
+    "whatsappMessage": "Hi Build My Site! I'd like to enquire about a website."
+  }
+}

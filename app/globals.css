@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Monochrome base tokens + poppy reference accents */
+  /* High-contrast base tokens + punchy studio accents */
   --color-pure-white: #FFFFFF;
-  --color-off-white: #F5F5F5;
+  --color-off-white: #FAFAFA;
   --color-light-grey: #E5E5E5;
   --color-mid-grey: #A3A3A3;
   --color-dark-grey: #525252;
   --color-pure-black: #0A0A0A;
   --color-panel-black: #111111;
-  --color-pop-coral: #FE5139;
-  --color-pop-violet: #983BFF;
-  --color-pop-lime: #E7FD3A;
+  --color-pop-coral: #FF3B1F;
+  --color-pop-violet: #8B1DFF;
+  --color-pop-lime: #E2FF00;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -20,13 +20,42 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #F5F5F5;
+    background-color: #FAFAFA;
     color: #0A0A0A;
+    scrollbar-width: thin;
+    scrollbar-color: #8B1DFF #0A0A0A;
+  }
+
+  /* Bold studio custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0A0A0A;
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #8B1DFF;
+    border-radius: 9999px;
+    border: 2px solid #0A0A0A;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #E2FF00;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    background: #FF3B1F;
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #F5F5F5;
+    background-color: #FAFAFA;
+    background-image: radial-gradient(rgba(10, 10, 10, 0.17) 1.4px, transparent 1.4px);
+    background-size: 24px 24px;
     color: #0A0A0A;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
@@ -42,7 +71,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid currentColor;
+    outline: 2px solid #8B1DFF;
     outline-offset: 3px;
   }
 }
@@ -55,30 +84,42 @@
   }
 }
 
-/* 24px dot-grid patterns with crisp visible opacity */
+/* Crisp 24px dot-grid patterns */
 .bg-dot-light {
-  background-color: #F5F5F5;
-  background-image: radial-gradient(rgba(10, 10, 10, 0.16) 1.35px, transparent 1.35px);
+  background-color: #FAFAFA;
+  background-image: radial-gradient(rgba(10, 10, 10, 0.17) 1.4px, transparent 1.4px);
   background-size: 24px 24px;
 }
 
 .bg-dot-dark {
   background-color: #0A0A0A;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.17) 1.35px, transparent 1.35px);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.19) 1.4px, transparent 1.4px);
   background-size: 24px 24px;
 }
 
-/* Soft, large monochrome elevation shadows */
+/* Bold, punchy offset & soft studio elevation shadows */
 .shadow-soft {
-  box-shadow: 0 20px 50px -15px rgba(10, 10, 10, 0.12);
+  box-shadow: 0 18px 44px -14px rgba(10, 10, 10, 0.16);
 }
 
 .shadow-tile {
-  box-shadow: 0 24px 48px -12px rgba(10, 10, 10, 0.14);
+  box-shadow: 6px 6px 0 #0A0A0A;
 }
 
 .shadow-nav {
-  box-shadow: 0 12px 36px -12px rgba(10, 10, 10, 0.12);
+  box-shadow: 0 6px 0 #0A0A0A;
+}
+
+.shadow-pop-lime {
+  box-shadow: 6px 6px 0 #E2FF00;
+}
+
+.shadow-pop-violet {
+  box-shadow: 6px 6px 0 #8B1DFF;
+}
+
+.shadow-pop-coral {
+  box-shadow: 6px 6px 0 #FF3B1F;
 }
 
 /* Slow spinning animation for the circular sticker badge */

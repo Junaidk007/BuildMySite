@@ -32,6 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: brand.seo.title,
   description: brand.seo.description,
+  keywords: brand.seo.keywords,
   alternates: {
     canonical: "/",
   },

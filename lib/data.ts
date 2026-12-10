@@ -27,6 +27,7 @@ export interface SiteData {
       title: string;
       description: string;
       ogImage: string;
+      keywords: string[];
     };
   };
   navigation: {

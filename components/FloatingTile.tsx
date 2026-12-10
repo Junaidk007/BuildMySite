@@ -12,7 +12,6 @@ export type TileTone = "white" | "black" | "grey" | "coral" | "violet" | "lime";
 
 interface FloatingTileProps {
   children: ReactNode;
-  label: string;
   tone?: TileTone;
   className?: string;
   parallaxStrength?: number;
@@ -36,7 +35,6 @@ const TONE_CLASSES: Record<TileTone, string> = {
  */
 export function FloatingTile({
   children,
-  label,
   tone = "white",
   className = "",
   parallaxStrength = 18,
@@ -68,7 +66,7 @@ export function FloatingTile({
 
   return (
     <motion.div
-      aria-label={label}
+      aria-hidden="true"
       style={prefersReducedMotion ? undefined : { x: springX, y: springY }}
       className={`${hideOnMobile ? "hidden md:flex" : "flex"} pointer-events-none select-none items-center justify-center ${className}`}
     >

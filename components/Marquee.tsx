@@ -12,7 +12,7 @@ export function Marquee() {
   const { items } = siteData.marquee;
 
   return (
-    <div
+    <section
       aria-label="Capabilities highlight"
       className="w-full overflow-hidden border-y-2 border-[#8B1DFF] bg-[#0A0A0A] py-4 text-[#FFFFFF]"
     >
@@ -40,6 +40,6 @@ export function Marquee() {
           </span>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

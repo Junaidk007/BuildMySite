@@ -48,6 +48,17 @@ npm run start
    - `NEXT_PUBLIC_SITE_URL=https://your-domain.vercel.app`
 4. Click **Deploy**. Vercel automatically detects Next.js and serves the static pages and optimized images.
 
+## Deploying to Netlify
+
+`netlify.toml` is already configured with `npm run build`, `.next`, Node 22, and `@netlify/plugin-nextjs`.
+
+1. Push this repository to GitHub, GitLab, or Bitbucket.
+2. Import the repository in the [Netlify Dashboard](https://app.netlify.com/start) (Netlify reads `netlify.toml` automatically).
+3. Add environment variables in **Site configuration → Environment variables**:
+   - `NEXT_PUBLIC_WHATSAPP_NUMBER=917880731177`
+   - `NEXT_PUBLIC_SITE_URL=https://your-site.netlify.app`
+4. Click **Deploy site** (or run `npx netlify-cli deploy --prod`).
+
 ## Sample Work Placeholders
 
 Replace the placeholder screenshots in `public/samples/` (`little-knot-placeholder.png` and `sweetsis-placeholder.png`) with live captures of each project (look for `TODO` comments in `app/page.tsx` and `components/SampleCard.tsx`).

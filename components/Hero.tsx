@@ -29,7 +29,6 @@ export function Hero() {
       <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6">
         {/* Desktop floating app-icon tiles (6 scattered around the hero) */}
         <FloatingTile
-          label="Phone contact"
           tone="black"
           hideOnMobile
           parallaxStrength={16}
@@ -41,7 +40,6 @@ export function Hero() {
         </FloatingTile>
 
         <FloatingTile
-          label="WhatsApp integration"
           tone="lime"
           hideOnMobile
           parallaxStrength={22}
@@ -53,7 +51,6 @@ export function Hero() {
         </FloatingTile>
 
         <FloatingTile
-          label="Image gallery"
           tone="white"
           hideOnMobile
           parallaxStrength={14}
@@ -65,7 +62,6 @@ export function Hero() {
         </FloatingTile>
 
         <FloatingTile
-          label="Online store cart"
           tone="violet"
           hideOnMobile
           parallaxStrength={20}
@@ -77,7 +73,6 @@ export function Hero() {
         </FloatingTile>
 
         <FloatingTile
-          label="Search and SEO"
           tone="coral"
           hideOnMobile
           parallaxStrength={18}
@@ -89,7 +84,6 @@ export function Hero() {
         </FloatingTile>
 
         <FloatingTile
-          label="Mobile responsive design"
           tone="black"
           hideOnMobile
           parallaxStrength={24}
@@ -106,7 +100,6 @@ export function Hero() {
           className="mb-7 flex items-center justify-center gap-4 md:hidden"
         >
           <FloatingTile
-            label="WhatsApp integration"
             tone="lime"
             floatDuration={5.6}
             floatDelay={0.2}
@@ -114,7 +107,6 @@ export function Hero() {
             <WhatsAppFaIcon className="h-6 w-6" />
           </FloatingTile>
           <FloatingTile
-            label="Online store cart"
             tone="violet"
             floatDuration={5.2}
             floatDelay={0.7}
@@ -122,7 +114,6 @@ export function Hero() {
             <CartFaIcon className="h-6 w-6 text-[#E2FF00]" />
           </FloatingTile>
           <FloatingTile
-            label="Mobile responsive design"
             tone="coral"
             floatDuration={5.8}
             floatDelay={1.1}
